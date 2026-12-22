@@ -3,171 +3,439 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tristan Fahrasmanedd — Portfolio BTS SIO SISR</title>
-  <meta name="description" content="Portfolio de Tristan Fahrasmane, étudiant en BTS SIO option SISR et alternant technicien relation utilisateur au SDIS 77.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b0f19">
+  <title>Tristan Fahrasmane — BTS SIO SISR</title>
+  <meta name="description" content="Portfolio de Tristan Fahrasmane, étudiant en BTS SIO SISR et alternant au SDIS 77. Projets, compétences, veille.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b0f19'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Arial' font-weight='600' text-anchor='middle' fill='%2338bdf8'%3ETF%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
+  <a class="skip" href="#main" id="skipLink">Aller au contenu</a>
 
-  <a class="skip" href="#main">Aller au contenu</a>
-
-  <header class="head">
-    <div class="head-inner">
-      <a class="name" href="#top">Tristan Fahrasmaneee</a>
-      <nav aria-label="Sommaire">
-        <a href="#projets">Projets</a>
-        <a href="#competences">Compétences</a>
-        <a href="#veille">Veille</a>
-        <a class="nav-cta" href="#contact">Contact</a>
-      </nav>
-    </div>
+  <header class="site-head">
+    <a class="brand" href="#index"><span class="brand-mark" aria-hidden="true">TF</span>Tristan Fahrasmane</a>
+    <button class="btn btn-ghost menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainTabs">Menu</button>
+    <nav aria-label="Sections du portfolio">
+      <ul class="tabs" id="mainTabs">
+        <li><a href="#index" data-tab="index">Accueil</a></li>
+        <li><a href="#parcours" data-tab="parcours">Parcours</a></li>
+        <li><a href="#realisations" data-tab="realisations">Réalisations</a></li>
+        <li><a href="#competences" data-tab="competences">Compétences</a></li>
+        <li><a href="#veille" data-tab="veille">Veille</a></li>
+        <li><a href="#contact" data-tab="contact">Contact</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
 
-    <!-- ============ HERO ============ -->
-    <section id="top" class="hero">
-      <p class="eyebrow">Portfolio · BTS SIO SISR · 2026</p>
-      <h1>Tristan Fahrasmane</h1>
-      <p class="lead">
-        Étudiant en BTS SIO option SISR, alternant technicien relation utilisateur au SDIS 77.
-      </p>
-      <p class="hero-body">
-        Je me forme à l'administration des systèmes et des réseaux. Au quotidien, je réponds aux utilisateurs, je prépare leurs postes et je gère leurs accès.
-      </p>
+    <!-- ===================== ACCUEIL ===================== -->
+    <section class="panel home" id="index" aria-label="Accueil">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="badge-live"><span class="dot" aria-hidden="true"></span>Alternance en cours — SDIS 77</p>
+          <h1>Tristan Fahrasmane</h1>
+          <p class="hero-role">BTS SIO option SISR. Technicien relation utilisateur au SDIS 77.</p>
+          <p class="hero-text">J'aime comprendre comment un réseau tient debout, et pourquoi il tombe. En alternance, je dépanne des utilisateurs et je prépare leurs postes. En formation, je monte des maquettes : Active Directory, GLPI, VLAN. Ce site, c'est mon carnet de bord.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#realisations">Voir ce que j'ai fait</a>
+            <a class="btn btn-ghost" href="cv.pdf" download>Mon CV</a>
+          </div>
+        </div>
 
-      <p class="actions">
-        <a class="btn" href="#projets">Voir mes projets</a>
-        <a class="btn btn-quiet" href="cv.pdf">Mon CV (PDF)</a>
-      </p>
-    </section>
-
-    <!-- ============ PROJETS (grille) ============ -->
-    <section id="projets">
-      <header class="sec-head">
-        <h2>Projets</h2>
-        <p class="lead">Une sélection de réalisations en alternance et en formation.</p>
-      </header>
-
-      <div class="grid">
-
-        <article class="card">
-          <header class="card-head">
-            <h3>Traiter les tickets d'assistance</h3>
-            <span class="card-date">2026</span>
-          </header>
-          <p class="card-role">Alternance · SDIS 77</p>
-          <p class="card-desc">
-            Prise en charge des tickets, diagnostic à distance, escalade vers le niveau 2, mise à jour de l'inventaire.
-          </p>
-          <ul class="card-stack">
-            <li>GLPI</li>
-            <li>Active Directory</li>
-            <li>Prise en main à distance</li>
-          </ul>
-        </article>
-
-        <article class="card">
-          <header class="card-head">
-            <h3>Préparer des postes de travail</h3>
-            <span class="card-date">2026</span>
-          </header>
-          <p class="card-role">Alternance · SDIS 77</p>
-          <p class="card-desc">
-            Installation de Windows et des logiciels, jonction au domaine, contrôle des paramètres de sécurité.
-          </p>
-          <ul class="card-stack">
-            <li>Windows</li>
-            <li>Active Directory</li>
-            <li>GLPI</li>
-          </ul>
-        </article>
-
-        <article class="card">
-          <header class="card-head">
-            <h3>Monter un domaine Active Directory</h3>
-            <span class="card-date">2026</span>
-          </header>
-          <p class="card-role">Formation · TP</p>
-          <p class="card-desc">
-            Création du domaine, des OU, des utilisateurs et des groupes, configuration DNS/DHCP et GPO.
-          </p>
-          <ul class="card-stack">
-            <li>Windows Server 2022</li>
-            <li>AD DS</li>
-            <li>GPO</li>
-            <li>VirtualBox</li>
-          </ul>
-        </article>
-
-        <article class="card">
-          <header class="card-head">
-            <h3>Installer GLPI sur Debian</h3>
-            <span class="card-date">2026</span>
-          </header>
-          <p class="card-role">Formation · TP</p>
-          <p class="card-desc">
-            Installation de la pile LAMP, configuration de GLPI, création des entités, profils et utilisateurs.
-          </p>
-          <ul class="card-stack">
-            <li>Debian 12</li>
-            <li>Apache</li>
-            <li>MariaDB</li>
-            <li>GLPI</li>
-          </ul>
-        </article>
-
-        <article class="card">
-          <header class="card-head">
-            <h3>Séparer un réseau avec des VLAN</h3>
-            <span class="card-date">2026</span>
-          </header>
-          <p class="card-role">Formation · TP</p>
-          <p class="card-desc">
-            Schéma réseau, plan d'adressage, configuration des VLAN et des trunks, routage inter-VLAN.
-          </p>
-          <ul class="card-stack">
-            <li>Cisco Packet Tracer</li>
-            <li>VLAN</li>
-            <li>Trunk</li>
-          </ul>
-        </article>
-
-        <article class="card">
-          <header class="card-head">
-            <h3>Gérer des comptes et des droits</h3>
-            <span class="card-date">2026</span>
-          </header>
-          <p class="card-role">Alternance · SDIS 77</p>
-          <p class="card-desc">
-            Création, modification et désactivation des comptes, gestion des groupes et vérification des accès.
-          </p>
-          <ul class="card-stack">
-            <li>Active Directory</li>
-            <li>Groupes</li>
-          </ul>
-        </article>
-
+        <aside class="hero-card" aria-labelledby="facts-title">
+          <h2 id="facts-title">En ce moment</h2>
+          <dl class="facts">
+            <div><dt>Formation</dt><dd>BTS SIO SISR, 1re année</dd></div>
+            <div><dt>Alternance</dt><dd>Technicien relation utilisateur — SDIS 77</dd></div>
+            <div><dt>E-mail</dt><dd><a href="mailto:tristan.fahrasmane@cfautec.fr">tristan.fahrasmane@cfautec.fr</a></dd></div>
+            <div><dt>Ce que je cherche</dt><dd>Stage, alternance, projets réseau</dd></div>
+          </dl>
+        </aside>
       </div>
     </section>
 
-    <!-- ============ CONTACT (ancrage) ============ -->
-    <section id="contact" class="contact">
-      <h2>Contact</h2>
-      <p class="lead">Pour un stage, une alternance ou une question, écris-moi.</p>
-      <p class="mail">
-        <a href="mailto:tristan.fahrasmane@cfautec.fr">tristan.fahrasmane@cfautec.fr</a>
-      </p>
+    <!-- ===================== PARCOURS ===================== -->
+    <section class="panel" id="parcours" aria-label="Parcours">
+      <h1>Parcours</h1>
+      <p class="lead">De l'alternance à la formation. Ce que je fais, et dans quel cadre.</p>
+
+      <ol class="timeline">
+        <li class="tl-item tl-current">
+          <span class="tl-date">[mois] 2026 — aujourd'hui</span>
+          <h3>Technicien relation utilisateur</h3>
+          <p class="tl-org">SDIS 77 — Service départemental d'incendie et de secours de Seine-et-Marne</p>
+          <p>Je suis la première personne que les utilisateurs appellent quand ça ne marche pas. Concrètement :</p>
+          <ul>
+            <li>je prends les appels, les mails et les tickets ;</li>
+            <li>je règle ce qui peut l'être, je passe au niveau 2 sinon ;</li>
+            <li>je prépare et j'installe les postes ;</li>
+            <li>je gère les comptes et les droits ;</li>
+            <li>je tiens l'inventaire et la doc à jour.</li>
+          </ul>
+          <ul class="tags"><li>Windows</li><li>Active Directory</li><li>GLPI</li><li>Prise en main à distance</li></ul>
+        </li>
+        <li class="tl-item">
+          <span class="tl-date">2026 — 2028</span>
+          <h3>BTS SIO option SISR</h3>
+          <p class="tl-org">[nom de l'établissement]</p>
+          <p>SISR, c'est « Solutions d'infrastructure, systèmes et réseaux ». On y apprend à installer, administrer et sécuriser des serveurs et des réseaux, et à supporter les utilisateurs. C'est exactement ce que je fais en alternance, mais avec le recul théorique.</p>
+        </li>
+        <li class="tl-item">
+          <span class="tl-date">[année]</span>
+          <h3>[Baccalauréat ou diplôme précédent]</h3>
+          <p class="tl-org">[établissement]</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ===================== REALISATIONS ===================== -->
+    <section class="panel" id="realisations" aria-label="Réalisations">
+      <h1>Réalisations</h1>
+      <p class="lead">Ce que j'ai fait, avec le contexte, les outils et ce que j'en ai retiré.</p>
+
+      <h2>En alternance</h2>
+
+      <details class="proj">
+        <summary>Traiter les tickets d'assistance<span class="date">2026</span></summary>
+        <div class="proj-body">
+          <ul class="tags"><li>GLPI</li><li>prise en main à distance</li><li>Active Directory</li></ul>
+          <dl>
+            <dt>Contexte</dt>
+            <dd>Un utilisateur a un problème : il ouvre un ticket ou il appelle. À moi de prendre le relais.</dd>
+            <dt>Ce que j'ai fait</dt>
+            <dd><ul>
+              <li>Je prends en charge les tickets et je fixe la priorité.</li>
+              <li>Je dépanne à distance ou sur place : messagerie, impression, mot de passe, accès aux dossiers.</li>
+              <li>Si je ne peux pas régler, je transmets au niveau 2 avec ce que j'ai déjà testé.</li>
+              <li>J'écris une fiche quand le même problème revient.</li>
+            </ul></dd>
+            <dt>Résultat</dt>
+            <dd>[nombre de tickets traités, délai moyen, ce que tu as retenu]</dd>
+          </dl>
+        </div>
+      </details>
+
+      <details class="proj">
+        <summary>Préparer des postes de travail<span class="date">2026</span></summary>
+        <div class="proj-body">
+          <ul class="tags"><li>Windows</li><li>Active Directory</li><li>GLPI</li></ul>
+          <dl>
+            <dt>Contexte</dt>
+            <dd>Arrivée de nouveaux agents, remplacement de postes anciens.</dd>
+            <dt>Ce que j'ai fait</dt>
+            <dd><ul>
+              <li>J'installe Windows et les logiciels demandés.</li>
+              <li>Je joins le poste au domaine et je vérifie les paramètres de sécurité.</li>
+              <li>J'ajoute le matériel à l'inventaire.</li>
+              <li>Je remets le poste à l'utilisateur et je lui explique les premières étapes.</li>
+            </ul></dd>
+            <dt>Résultat</dt>
+            <dd>[nombre de postes préparés, temps par poste]</dd>
+          </dl>
+        </div>
+      </details>
+
+      <details class="proj">
+        <summary>Gérer des comptes et des droits<span class="date">2026</span></summary>
+        <div class="proj-body">
+          <ul class="tags"><li>Active Directory</li></ul>
+          <dl>
+            <dt>Contexte</dt>
+            <dd>Chaque arrivée, départ ou changement de service demande de modifier des accès.</dd>
+            <dt>Ce que j'ai fait</dt>
+            <dd><ul>
+              <li>Je crée, modifie et désactive des comptes.</li>
+              <li>J'ajoute les personnes aux bons groupes (dossiers partagés, messagerie).</li>
+              <li>Je vérifie que chacun n'a accès qu'à ce dont il a besoin.</li>
+            </ul></dd>
+            <dt>Résultat</dt>
+            <dd>[ce que ça a changé pour toi ou pour l'équipe]</dd>
+          </dl>
+        </div>
+      </details>
+
+      <h2>En formation</h2>
+
+      <details class="proj">
+        <summary>Monter un domaine Active Directory<span class="date">2026</span></summary>
+        <div class="proj-body">
+          <ul class="tags"><li>Windows Server 2022</li><li>AD DS</li><li>DNS</li><li>DHCP</li><li>GPO</li><li>VirtualBox</li></ul>
+          <dl>
+            <dt>Contexte</dt>
+            <dd>TP en maquette virtuelle : simuler le réseau d'une petite entreprise.</dd>
+            <dt>Objectif</dt>
+            <dd>Centraliser les comptes, les noms et les adresses IP.</dd>
+            <dt>Ce que j'ai fait</dt>
+            <dd><ul>
+              <li>Installation de Windows Server dans une machine virtuelle.</li>
+              <li>Création du domaine, des unités d'organisation, des utilisateurs et des groupes.</li>
+              <li>Configuration du DNS et du DHCP.</li>
+              <li>Création de stratégies de groupe (fond d'écran, lecteur réseau, restrictions).</li>
+              <li>Jonction d'un poste client et tests de connexion.</li>
+            </ul></dd>
+            <dt>Résultat</dt>
+            <dd>Le poste client ouvre une session sur le domaine et reçoit ses paramètres tout seul.</dd>
+          </dl>
+          <figure class="shot">
+            <div class="shot-ph">Capture d'écran à ajouter</div>
+            <figcaption>Exemple : console « Utilisateurs et ordinateurs Active Directory »</figcaption>
+          </figure>
+        </div>
+      </details>
+
+      <details class="proj">
+        <summary>Installer GLPI sur un serveur Debian<span class="date">2026</span></summary>
+        <div class="proj-body">
+          <ul class="tags"><li>Debian 12</li><li>Apache</li><li>PHP</li><li>MariaDB</li><li>GLPI</li></ul>
+          <dl>
+            <dt>Contexte</dt>
+            <dd>TP : mettre en place un outil de gestion de parc et de tickets.</dd>
+            <dt>Ce que j'ai fait</dt>
+            <dd><ul>
+              <li>Installation de Debian, Apache, PHP et MariaDB.</li>
+              <li>Installation et configuration de GLPI.</li>
+              <li>Création d'entités, de profils et d'utilisateurs.</li>
+              <li>Import d'un inventaire de test et création de tickets.</li>
+            </ul></dd>
+            <dt>Résultat</dt>
+            <dd>Un serveur GLPI accessible depuis le réseau, avec inventaire et suivi de tickets.</dd>
+          </dl>
+          <figure class="shot">
+            <div class="shot-ph">Capture d'écran à ajouter</div>
+            <figcaption>Exemple : tableau de bord GLPI avec l'inventaire</figcaption>
+          </figure>
+        </div>
+      </details>
+
+      <details class="proj">
+        <summary>Séparer un réseau avec des VLAN<span class="date">2026</span></summary>
+        <div class="proj-body">
+          <ul class="tags"><li>Cisco Packet Tracer</li><li>VLAN</li><li>trunk</li><li>routage inter-VLAN</li></ul>
+          <dl>
+            <dt>Contexte</dt>
+            <dd>Dans le réseau de départ, tous les services étaient mélangés.</dd>
+            <dt>Ce que j'ai fait</dt>
+            <dd><ul>
+              <li>Schéma du réseau et plan d'adressage.</li>
+              <li>Configuration des VLAN et des liaisons trunk.</li>
+              <li>Routage entre VLAN et tests de communication.</li>
+            </ul></dd>
+            <dt>Résultat</dt>
+            <dd>Les services communiquent seulement comme prévu.</dd>
+          </dl>
+          <figure class="shot">
+            <div class="shot-ph">Capture d'écran à ajouter</div>
+            <figcaption>Exemple : topologie Packet Tracer</figcaption>
+          </figure>
+        </div>
+      </details>
+    </section>
+
+    <!-- ===================== COMPETENCES ===================== -->
+    <section class="panel" id="competences" aria-label="Compétences">
+      <h1>Compétences</h1>
+      <p class="lead">Le référentiel du BTS SIO, et où je l'ai travaillé.</p>
+      <p id="skillSummary"></p>
+
+      <article class="bloc-card">
+        <h3 class="bloc-title"><span class="bloc-num">Bloc 1</span>Support et mise à disposition de services informatiques</h3>
+        <div class="scroll"><table>
+        <thead><tr><th scope="col">Compétence</th><th scope="col">Où je l'ai travaillée</th><th scope="col">Statut</th></tr></thead>
+        <tbody>
+          <tr><td>Gérer le patrimoine informatique</td><td class="where">Inventaire GLPI, préparation de postes</td><td class="st wip"><span class="badge">En cours</span></td></tr>
+          <tr><td>Répondre aux incidents et aux demandes d'assistance et d'évolution</td><td class="where">Tickets en alternance</td><td class="st ok"><span class="badge">Acquise</span></td></tr>
+          <tr><td>Développer la présence en ligne de l'organisation</td><td class="where">[à renseigner]</td><td class="st todo"><span class="badge">À voir</span></td></tr>
+          <tr><td>Travailler en mode projet</td><td class="where">Projets de groupe en cours</td><td class="st wip"><span class="badge">En cours</span></td></tr>
+          <tr><td>Mettre à disposition des utilisateurs un service informatique</td><td class="where">Domaine AD, GLPI</td><td class="st wip"><span class="badge">En cours</span></td></tr>
+          <tr><td>Organiser son développement professionnel</td><td class="where">Portfolio, veille</td><td class="st wip"><span class="badge">En cours</span></td></tr>
+        </tbody>
+      </table></div>
+      </article>
+
+      <article class="bloc-card">
+        <h3 class="bloc-title"><span class="bloc-num">Bloc 2</span>Administration des systèmes et des réseaux (option SISR)</h3>
+        <div class="scroll"><table>
+        <thead><tr><th scope="col">Compétence</th><th scope="col">Où je l'ai travaillée</th><th scope="col">Statut</th></tr></thead>
+        <tbody>
+          <tr><td>Concevoir une solution d'infrastructure réseau</td><td class="where">Schéma et plan d'adressage des VLAN</td><td class="st wip"><span class="badge">En cours</span></td></tr>
+          <tr><td>Installer, tester et déployer une solution d'infrastructure réseau</td><td class="where">Domaine AD, GLPI, Packet Tracer</td><td class="st wip"><span class="badge">En cours</span></td></tr>
+          <tr><td>Exploiter, dépanner et superviser une solution d'infrastructure réseau</td><td class="where">Dépannage en alternance</td><td class="st wip"><span class="badge">En cours</span></td></tr>
+        </tbody>
+      </table></div>
+      </article>
+
+      <article class="bloc-card">
+        <h3 class="bloc-title"><span class="bloc-num">Bloc 3</span>Cybersécurité des services informatiques</h3>
+        <div class="scroll"><table>
+        <thead><tr><th scope="col">Compétence</th><th scope="col">Où je l'ai travaillée</th><th scope="col">Statut</th></tr></thead>
+        <tbody>
+          <tr><td>Protéger les données à caractère personnel</td><td class="where">[à renseigner]</td><td class="st todo"><span class="badge">À voir</span></td></tr>
+          <tr><td>Préserver l'identité numérique de l'organisation</td><td class="where">[à renseigner]</td><td class="st todo"><span class="badge">À voir</span></td></tr>
+          <tr><td>Sécuriser les équipements et les usages des utilisateurs</td><td class="where">GPO, gestion des droits</td><td class="st wip"><span class="badge">En cours</span></td></tr>
+          <tr><td>Garantir la disponibilité, l'intégrité et la confidentialité des services et des données face aux cyberattaques</td><td class="where">[à renseigner]</td><td class="st todo"><span class="badge">À voir</span></td></tr>
+          <tr><td>Assurer la cybersécurité d'une solution d'infrastructure réseau, système, applicatif</td><td class="where">[à renseigner]</td><td class="st todo"><span class="badge">À voir</span></td></tr>
+        </tbody>
+      </table></div>
+      </article>
+
+      <h2>Outils</h2>
+      <div class="tools-grid">
+        <div class="tool-group"><h3>Systèmes</h3><ul class="tags"><li>Windows 10 / 11</li><li>Windows Server</li><li>Debian</li></ul></div>
+        <div class="tool-group"><h3>Réseau</h3><ul class="tags"><li>VLAN</li><li>DHCP</li><li>DNS</li><li>Routage</li><li>Cisco Packet Tracer</li></ul></div>
+        <div class="tool-group"><h3>Administration</h3><ul class="tags"><li>Active Directory</li><li>GLPI</li><li>VirtualBox</li><li>PowerShell</li><li>Bash</li></ul></div>
+        <div class="tool-group"><h3>Langues</h3><ul class="tags"><li>Français</li><li>Anglais technique</li></ul></div>
+      </div>
+    </section>
+
+    <!-- ===================== VEILLE ===================== -->
+    <section class="panel" id="veille" aria-label="Veille">
+      <h1>Veille technologique</h1>
+
+      <h2>Mon sujet</h2>
+      <p>[Écris ton sujet ici. Exemples : « Les attaques par rançongiciel contre les services publics », ou « La fin du support de Windows 10 et ses conséquences pour un parc de postes ».]</p>
+      <p>[Explique en deux ou trois phrases pourquoi ce sujet compte pour ton travail et ta formation.]</p>
+
+      <h2>Mes sources</h2>
+      <ul class="source-grid">
+        <li><a class="source-card" href="https://www.cert.ssi.gouv.fr"><strong>CERT-FR</strong><span>Alertes sur les vulnérabilités et les menaces en cours.</span></a></li>
+        <li><a class="source-card" href="https://cyber.gouv.fr"><strong>ANSSI</strong><span>Guides et bonnes pratiques de sécurité.</span></a></li>
+        <li><a class="source-card" href="https://www.cnil.fr"><strong>CNIL</strong><span>Protection des données personnelles.</span></a></li>
+        <li><a class="source-card" href="https://www.lemagit.fr"><strong>LeMagIT</strong><span>Actualité des infrastructures et de la sécurité.</span></a></li>
+      </ul>
+
+      <h2>Ma méthode</h2>
+      <p>[Décris où tu lis (agrégateur RSS, alertes mail), à quelle fréquence, et comment tu gardes et résumes les articles.]</p>
+
+      <h2>Journal de veille</h2>
+      <article class="journal-entry">
+        <h3>[Titre de l'article]</h3>
+        <p class="small">[date, source]</p>
+        <p>[Résumé en deux ou trois phrases, et ce que ça change pour toi ou pour ton service.]</p>
+      </article>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="panel" id="contact" aria-label="Contact">
+      <h1>Contact</h1>
+      <p class="lead">Pour un stage, une mission ou une question sur mon parcours, écris-moi.</p>
+
+      <div class="contact-card">
+        <p class="small">E-mail</p>
+        <a class="mail" href="mailto:tristan.fahrasmane@cfautec.fr">tristan.fahrasmane@cfautec.fr</a>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:tristan.fahrasmane@cfautec.fr">Envoyer un e-mail</a>
+          <button class="btn btn-ghost" type="button" id="copyMail">Copier l'adresse</button>
+        </div>
+        <p class="copy-status" id="copyStatus" role="status"></p>
+      </div>
+
+      <h2>Ailleurs</h2>
+      <ul class="link-list">
+        <li><a class="btn btn-ghost" href="cv.pdf">Mon CV (PDF)</a></li>
+        <li><a class="btn btn-ghost" href="https://www.linkedin.com/in/ton-profil">LinkedIn</a></li>
+        <li><a class="btn btn-ghost" href="https://github.com/ton-pseudo">GitHub</a></li>
+      </ul>
     </section>
 
   </main>
 
-  <footer class="foot">
-    © <span id="year">2026</span> Tristan Fahrasmane
-  </footer>
+  <footer>© <span id="year">2026</span> Tristan Fahrasmane — fait à la main, pas par un générateur.</footer>
+
+  <a class="btn btn-primary fab" id="fab" href="#contact">Me contacter</a>
 
   <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
+    (function () {
+      var EMAIL = 'tristan.fahrasmane@cfautec.fr';
+      var ids = ['index', 'parcours', 'realisations', 'competences', 'veille', 'contact'];
+      var titles = { index: '', parcours: 'Parcours', realisations: 'Réalisations', competences: 'Compétences', veille: 'Veille', contact: 'Contact' };
+      var panels = document.querySelectorAll('.panel');
+      var tabs = document.querySelectorAll('.tabs a[data-tab]');
+      var fab = document.getElementById('fab');
+      var menuBtn = document.getElementById('menuBtn');
+      var tabList = document.getElementById('mainTabs');
+
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      function setMenu(open) {
+        tabList.classList.toggle('open', open);
+        menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        menuBtn.textContent = open ? 'Fermer' : 'Menu';
+      }
+      menuBtn.addEventListener('click', function () { setMenu(!tabList.classList.contains('open')); });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && tabList.classList.contains('open')) { setMenu(false); menuBtn.focus(); }
+      });
+
+      function show(id) {
+        if (typeof id !== 'string') id = location.hash.replace('#', '');
+        if (ids.indexOf(id) === -1) id = 'index';
+        panels.forEach(function (p) { p.classList.toggle('active', p.id === id); });
+        tabs.forEach(function (a) {
+          if (a.dataset.tab === id) a.setAttribute('aria-current', 'page');
+          else a.removeAttribute('aria-current');
+        });
+        fab.classList.toggle('hidden', id === 'contact');
+        document.title = (titles[id] ? titles[id] + ' | ' : '') + 'Tristan Fahrasmane — BTS SIO SISR';
+        setMenu(false);
+        window.scrollTo(0, 0);
+      }
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+        if (!a) return;
+        var id = a.getAttribute('href').slice(1);
+        if (ids.indexOf(id) === -1) return;
+        e.preventDefault();
+        try { history.pushState(null, '', '#' + id); } catch (err) {}
+        show(id);
+      });
+      window.addEventListener('hashchange', function () { show(); });
+      window.addEventListener('popstate', function () { show(); });
+      show();
+
+      document.getElementById('skipLink').addEventListener('click', function (e) {
+        e.preventDefault();
+        document.getElementById('main').focus();
+      });
+
+      var a = document.querySelectorAll('td.st.ok').length;
+      var w = document.querySelectorAll('td.st.wip').length;
+      var t = document.querySelectorAll('td.st.todo').length;
+      document.getElementById('skillSummary').textContent =
+        'Sur ' + (a + w + t) + ' compétences : ' + a + ' acquise' + (a > 1 ? 's' : '') + ', ' + w + ' en cours, ' + t + ' à voir.';
+
+      var status = document.getElementById('copyStatus');
+      document.getElementById('copyMail').addEventListener('click', function () {
+        function done(ok) {
+          status.textContent = ok ? 'Adresse copiée.' : "La copie n'a pas marché, sélectionne l'adresse à la main.";
+          setTimeout(function () { status.textContent = ''; }, 2500);
+        }
+        function fallback() {
+          var ta = document.createElement('textarea');
+          ta.value = EMAIL; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+          document.body.appendChild(ta); ta.select();
+          var ok = false;
+          try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
+          document.body.removeChild(ta);
+          done(ok);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(EMAIL).then(function () { done(true); }, fallback);
+        } else { fallback(); }
+      });
+
+      var opened = [];
+      window.addEventListener('beforeprint', function () {
+        opened = [];
+        document.querySelectorAll('details').forEach(function (d) { if (!d.open) { opened.push(d); d.open = true; } });
+      });
+      window.addEventListener('afterprint', function () { opened.forEach(function (d) { d.open = false; }); });
+    })();
   </script>
 </body>
 </html>
