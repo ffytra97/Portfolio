@@ -1,5 +1,5 @@
 /* =========================================================
-   Portfolio Tristan Fahrasmane — style moderne & sobre
+   Portfolio Tristan Fahrasmane — moderne & sobre
    ========================================================= */
 
 :root {
@@ -21,7 +21,6 @@
 }
 
 * { box-sizing: border-box; }
-
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 
 body {
@@ -86,7 +85,7 @@ a:hover {
 .name:hover { text-decoration: none; color: var(--accent); }
 
 .head nav {
-  display: flex; gap: 20px;
+  display: flex; gap: 18px; align-items: center;
   font-size: 14px;
 }
 .head nav a {
@@ -100,6 +99,21 @@ a:hover {
   color: var(--ink);
   border-bottom-color: var(--ink);
   text-decoration: none;
+}
+
+/* Bouton Contact dans le header */
+.nav-cta {
+  background: var(--ink);
+  color: #fff !important;
+  padding: 6px 14px !important;
+  border-radius: var(--radius) !important;
+  border-bottom: none !important;
+  font-weight: 500;
+  transition: background .15s var(--ease);
+}
+.nav-cta:hover {
+  background: var(--accent);
+  color: #fff !important;
 }
 
 /* ---------- Main ---------- */
@@ -175,7 +189,6 @@ p.lead {
   margin-left: 8px;
   color: var(--ink-4);
 }
-
 .tools {
   font-size: 13px;
   color: var(--ink-3);
@@ -322,14 +335,7 @@ details[open] summary::after {
   transform: rotate(45deg);
   color: var(--accent);
 }
-details > *:not(summary) {
-  padding-left: 0;
-  padding-right: 0;
-}
-details > p.tools {
-  margin-top: -4px;
-  margin-bottom: 16px;
-}
+details > p.tools { margin-top: -4px; margin-bottom: 16px; }
 
 details dl {
   margin: 0 0 20px;
@@ -385,4 +391,26 @@ td.wip  { color: var(--wip); }
 td.todo { color: var(--todo); }
 
 .summary {
-  font-size
+  font-size: 14px;
+  color: var(--ink-3);
+  font-style: italic;
+  margin: 0 0 8px;
+}
+
+/* ---------- Outils (dl) ---------- */
+.tools-list {
+  display: grid;
+  gap: 10px;
+  margin: 16px 0 0;
+  padding: 0;
+  font-size: 15px;
+}
+.tools-list div {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 16px;
+  align-items: baseline;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--rule-soft);
+}
+.tools-list div:last-child {
